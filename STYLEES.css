@@ -1,0 +1,113 @@
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: linear-gradient(135deg, #ff00e6, #ff6a00, #00eaff);
+    background-size: 300% 300%;
+    animation: bgMove 6s infinite alternate ease-in-out;
+    color: #ffffff;
+}
+
+
+@keyframes bgMove {
+    0% { background-position: left top; }
+    100% { background-position: right bottom; }
+}
+
+
+header {
+    text-align: center;
+    padding: 55px 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid rgba(255,255,255,0.4);
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-shadow: 0 0 8px #ffffff;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+
+.about, .projects, .contact {
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+    background: rgba(255,255,255,0.12);
+    padding: 25px;
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    animation: fadeIn 0.7s ease;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    margin-top: 0;
+    color: #00ffe7;
+    font-weight: 600;
+    text-shadow: 0 0 10px #00ffe7;
+    border-left: 6px solid #ffea00;
+    padding-left: 10px;
+}
+
+
+.project-card {
+    background: linear-gradient(135deg, #ffea00, #ff00aa, #00f0ff);
+    background-size: 200% 200%;
+    padding: 18px;
+    margin: 16px 0;
+    border-radius: 14px;
+    color: #101010;
+    font-weight: 600;
+    transition: 0.3s ease;
+    animation: cardMove 5s infinite alternate;
+}
+
+@keyframes cardMove {
+    0% { background-position: left top; }
+    100% { background-position: right bottom; }
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255,255,255,0.8);
+}
+
+
+.contact a {
+    color: #ffea00;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 0 8px #ffea00;
+}
+
+.contact a:hover {
+    color: #00ffe7;
+    text-shadow: 0 0 10px #00ffe7;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+    color: #ffffff;
+    margin-top: 40px;
+    border-top: 2px solid rgba(255,255,255,0.3);
+    text-shadow: 0 0 8px #fff;
+}
